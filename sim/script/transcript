@@ -1,0 +1,110 @@
+# do sim.do
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap altera_mf C:/modelsim_ase/win32aloem/../altera/vhdl/altera_mf 
+# Copying C:/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:35 on Dec 13,2026
+# vcom -93 -work work ../../src/rom_data/rom_data.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package altera_mf_components
+# -- Compiling entity rom_data
+# -- Compiling architecture SYN of rom_data
+# End time: 13:17:35 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:36 on Dec 13,2026
+# vcom -93 -work work ../../src/rom_instructions/rom_instructions.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity rom_instructions
+# -- Compiling architecture SYN of rom_instructions
+# End time: 13:17:36 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:36 on Dec 13,2026
+# vcom -93 -work work ../../src/rising_edge_synchronizer.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity rising_edge_synchronizer
+# -- Compiling architecture beh of rising_edge_synchronizer
+# End time: 13:17:36 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:36 on Dec 13,2026
+# vcom -93 -work work ../../src/generic_counter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity generic_counter
+# -- Compiling architecture beh of generic_counter
+# End time: 13:17:36 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:36 on Dec 13,2026
+# vcom -93 -work work ../../src/dj_roomba_3000.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity dj_roomba_3000
+# -- Compiling architecture beh of dj_roomba_3000
+# End time: 13:17:36 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 13:17:36 on Dec 13,2026
+# vcom -93 -work work ../src/dj_roomba_3000_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity dj_roomba_3000_tb
+# -- Compiling architecture arch of dj_roomba_3000_tb
+# End time: 13:17:36 on Dec 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" dj_roomba_3000_tb 
+# Start time: 13:17:36 on Dec 13,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.dj_roomba_3000_tb(arch)
+# Loading work.generic_counter(beh)
+# Loading work.dj_roomba_3000(beh)
+# Loading work.rising_edge_synchronizer(beh)
+# Loading work.rom_instructions(syn)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading altera_mf.altera_common_conversion(body)
+# Loading altera_mf.altera_device_families(body)
+# Loading altera_mf.altsyncram(translated)
+# Loading altera_mf.altera_mf_components
+# Loading work.rom_data(syn)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: quinc  Hostname: Q  ProcessID: 29568
+#           Attempting to use alternate WLF file "./wlftt7cxn1".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftt7cxn1
+# wave activecursor not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# ** Note: All DJ Roomba 3000 simulation checks passed!
+#    Time: 4540 ns  Iteration: 0  Instance: /dj_roomba_3000_tb
+#  quit -f
+# End time: 13:17:37 on Dec 13,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 2
